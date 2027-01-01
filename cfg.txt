@@ -1,4 +1,4 @@
-url=https://qm.qq.com/q/你的群链接
+url=https://ai.laai0.cc/v1
 title=购买卡密
 share=分享给好友即可领取卡密
-group=https://qm.qq.com/q/你的群链接
+group=https://qun.qq.com/universal-share/share?ac=1&authKey=4ymu0nZoi%2B4Cn3s%2FhajvnNfE7sE58lUKNtE3515k2tP6pFm9Z0cqCoW9aavrcff%2F&busi_data=eyJncm91cENvZGUiOiI0NzUxNjM5MDUiLCJ0b2tlbiI6IlZJYVQwMlhRZUJDNStNWCtuMUJUclRENjl1VlM3TTZJSTZSRE5lR0g4eDVYM1RzMWczZWRWSVNOQmpmc2lwb20iLCJ1aW4iOiIzMDU2NDU5MzI4In0%3D&data=eVNvmTijQztv9BbP-QdcBaAQnS71dG_hqwczGF3BIPlWvpjSFobYOElbuRFpC_Tbraxhmx1XirNcYx9_NQRDOA&svctype=4&tempid=h5_group_info
