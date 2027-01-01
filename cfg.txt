@@ -1,4 +1,4 @@
-url=https://682.steamidc.cn/merchant/dashboard
+url=https://682.steamidc.cn/shop/VH313FOA
 title=购买卡密
 share=分享给好友即可领取卡密
 group=https://qun.qq.com/universal-share/share?ac=1&authKey=lZaM%2FaCTqHMD1zlufYxxhi%2FPJE%2Fy7fioKl%2FsvZ9%2F0lITMj318wMUQrSernUs2oaD&busi_data=eyJncm91cENvZGUiOiIxMTQyMzk2NDIxIiwidG9rZW4iOiI0QzgyZDFqNFkxWU9TUk4zMjNNS3NqaCtSR2R2cTQzczN0WDZ0MHFKRWtpemc4ckRmR3doNW1TZWNCK2loVkVrIiwidWluIjoiMzA1NjQ1OTMyOCJ9&data=XVuxBsTOpPsrdfyJ12mJ7PMpOoGtGbMBKTG-fQttapBvH7EgCqGM3yPZLa4K145-bEV7_mitKfCKsHYl6Qwviw&svctype=4&tempid=h5_group_info
