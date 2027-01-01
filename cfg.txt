@@ -1,0 +1,4 @@
+url=https://qm.qq.com/q/你的群链接
+title=购买卡密
+share=分享给好友即可领取卡密
+group=https://qm.qq.com/q/你的群链接
